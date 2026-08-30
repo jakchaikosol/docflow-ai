@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "test": "tsx lib/document-validator.test.ts"
   },
   "repository": {
     "type": "git",
@@ -29,6 +30,7 @@
     "@types/node": "^26.4.0",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.5",
+    "tsx": "^4.23.12",
     "typescript": "^7.0.2"
   }
 }
