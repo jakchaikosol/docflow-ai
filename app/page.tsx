@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { ChangeEvent, useRef, useState } from "react";
 
 type DocumentStatus = "Processing" | "Validated" | "Review";
@@ -166,7 +167,9 @@ export default function Home() {
 
               <span>{document.date}</span>
 
-              <button className="viewButton">View</button>
+              <Link href={`/documents/${document.id}`} className="viewButton">
+  View
+</Link>
             </div>
           ))}
         </div>
